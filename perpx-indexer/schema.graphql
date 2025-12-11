@@ -1,0 +1,5 @@
+type Position @entity {
+  id: ID!
+  trader: Bytes!
+  sizeUSD: BigInt!
+}

@@ -1,0 +1,7 @@
+{
+  "name": "perpx-keeper",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node src/bot.js"
+  }
+}
